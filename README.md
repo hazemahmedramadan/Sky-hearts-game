@@ -1,103 +1,103 @@
 # Sky-Heart Chronicles
 
-A 3D floating-island fantasy action-adventure game built with **Three.js** and **Vite**.
+لعبة مغامرات وأكشن ثلاثية الأبعاد تدور في جزر عائمة، مبنية باستخدام **Three.js** و **Vite**.
 
-🌐 **Live Demo:** [sky-heart-chronicles.vercel.app](https://sky-heart-chronicles.vercel.app/)
-
----
-
-## Features
-
-- **7 Handcrafted Stages:**
-  1. **Aetherhaven Village** — Safe Introduction
-  2. **Whisperwind Grove** — Exploration & Stepping Isles
-  3. **Sunken Spire Ruins** — Switches & Moving Platforms
-  4. **Cloudburst Strait** — Sky-Skiff Sea Crossing
-  5. **Skyway Speedway** — Pocket Kart Ring Challenge
-  6. **Starforge Sky-Dock** — Bolt & The Rocket Launch
-  7. **Slime Citadel** — Fortress & King Gloop Boss Fight
-- **Custom 3D Engine & Gameplay:**
-  - Third-person adventure camera with orbit controls (`Q` / `C`)
-  - Melee combat, spin attack, dodge roll, and platforming physics
-  - Procedural Web Audio sound effects & VFX particle system
-  - Full keyboard/mouse support plus touch virtual joystick for mobile devices
+🌐 **التجربة الحية (Live Demo):** [sky-heart-chronicles.vercel.app](https://sky-heart-chronicles.vercel.app/)
 
 ---
 
-## Controls
+## المميزات
 
-| Action | Keyboard / Mouse |
+- **7 مراحل مصممة بعناية:**
+  1. **Aetherhaven Village** — مقدمة آمنة للتعرف على التحكم والقرية
+  2. **Whisperwind Grove** — الاستكشاف والجزر المتدرجة
+  3. **Sunken Spire Ruins** — الألغاز والمفاتيح والمنصات المتحركة
+  4. **Cloudburst Strait** — عبور البحر على متن القارب الطائر
+  5. **Skyway Speedway** — تحدي الحلقات بسيارة السباق (Pocket Kart)
+  6. **Starforge Sky-Dock** — بولت وإطلاق الصاروخ
+  7. **Slime Citadel** — القلعة ومعركة الزعيم King Gloop
+- **محرك وأسلوب لعب ثلاثي الأبعاد متكامل:**
+  - كاميرا مغامرات من منظور الشخص الثالث مع إمكانية تدوير الكاميرا (`Q` / `C`)
+  - قتال قريب بالسيف، هجوم دوراني، تفادٍ (Dodge Roll)، وفيزياء قفز ومنصات
+  - مؤثرات صوتية مولّدة عبر Web Audio ونظام مؤثرات بصرية (VFX)
+  - دعم كامل للوحة المفاتيح والفأرة بالإضافة لعصا تحكم لمسية (Virtual Joystick) للهواتف
+
+---
+
+## أزرار التحكم
+
+| الإجراء | لوحة المفاتيح / الفأرة |
 | --- | --- |
-| **Move** | `W` `A` `S` `D` or Arrow Keys |
-| **Jump** | `Space` |
-| **Attack** | `J` or Left Mouse Click |
-| **Spin Attack** | `R` |
-| **Dodge / Roll** | `Shift` or `K` |
-| **Interact** | `E`, `F`, or `Enter` |
-| **Orbit Camera** | `Q` / `C` |
-| **Pause** | `Esc` or `P` |
+| **الحركة** | `W` `A` `S` `D` أو الأسهم |
+| **القفز** | `Space` |
+| **الهجوم** | `J` أو زر الفأرة الأيسر |
+| **الهجوم الدوراني** | `R` |
+| **التفادي / الدحرجة** | `Shift` أو `K` |
+| **التفاعل** | `E` أو `F` أو `Enter` |
+| **تدوير الكاميرا** | `Q` / `C` |
+| **إيقاف مؤقت** | `Esc` أو `P` |
 
 ---
 
-## Tech Stack
+## التقنيات المستخدمة
 
-- [Three.js](https://threejs.org/) (`^0.172.0`) — 3D WebGL rendering & GLTF model loading
-- [Vite](https://vitejs.dev/) (`^6.0.0`) — Development server & production bundler
-- Vanilla JavaScript (ES Modules) & CSS
+- [Three.js](https://threejs.org/) (`^0.172.0`) — العرض ثلاثي الأبعاد عبر WebGL وتحميل نماذج GLTF
+- [Vite](https://vitejs.dev/) (`^6.0.0`) — خادم التطوير وتجميع ملفات الإنتاج
+- JavaScript (ES Modules) و CSS
 
 ---
 
-## Getting Started
+## التشغيل المحلي
 
-### Prerequisites
+### المتطلبات
 
-- [Node.js](https://nodejs.org/) (v18 or higher recommended)
-- npm (included with Node.js)
+- [Node.js](https://nodejs.org/) (يفضل الإصدار 18 أو أحدث)
+- npm (يأتي مدمجاً مع Node.js)
 
-### Installation & Local Development
+### التثبيت والتشغيل للتطوير
 
 ```bash
-# 1. Clone the repository
-git clone https://github.com/hazemahmedramadan/Sky-hearts-game.git
+# 1. استنساخ المستودع
+git clone https://github.com/<your-username>/Sky-hearts.git
 cd Sky-hearts
 
-# 2. Install dependencies
+# 2. تثبيت الحزم
 npm install
 
-# 3. Start the development server
+# 3. تشغيل خادم التطوير
 npm run dev
 ```
 
-### Build for Production
+### البناء للإنتاج
 
 ```bash
-# Build into dist/
+# بناء المشروع في مجلد dist/
 npm run build
 
-# Preview the production build locally
+# معاينة نسخة الإنتاج محلياً
 npm run preview
 ```
 
 ---
 
-## Project Structure
+## هيكل المشروع
 
 ```text
 Sky-hearts/
-├── models/              # GLTF 3D models (characters, enemies, islands, vehicles)
+├── models/              # نماذج 3D بصيغة GLTF (شخصيات، أعداء، جزر، مركبات)
 ├── src/
-│   ├── engine/          # Asset loader, audio, camera, collision, input, VFX
-│   ├── game/            # Player controller, enemies, stages, world builder
-│   ├── styles/          # Game UI & HUD stylesheets
-│   ├── ui/              # HUD, menus, modals, virtual joystick
-│   └── main.js          # Main game loop & orchestrator
-├── index.html           # Entry HTML
-├── package.json         # Dependencies & scripts
-└── vite.config.js       # Vite configuration & model asset plugin
+│   ├── engine/          # محمل الأصول، الصوت، الكاميرا، التصادم، الإدخال، المؤثرات
+│   ├── game/            # تحكم اللاعب، الأعداء، المراحل، وباني العالم
+│   ├── styles/          # ملفات التنسيق وواجهة اللعبة
+│   ├── ui/              # واجهة المستخدم والقوائم وعصا التحكم اللمسية
+│   └── main.js          # الحلقة الرئيسية وإدارة اللعبة
+├── index.html           # صفحة البداية
+├── package.json         # الاعتماديات وأوامر التشغيل
+└── vite.config.js       # إعدادات Vite وإضافة نسخ مجلد النماذج
 ```
 
 ---
 
-## License
+## الرخصة
 
-This project is licensed under the [MIT License](./LICENSE).
+هذا المشروع مرخص بموجب رخصة [MIT](./LICENSE).
