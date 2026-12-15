@@ -58,7 +58,7 @@ A 3D floating-island fantasy action-adventure game built with **Three.js** and *
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/<your-username>/Sky-hearts.git
+git clone https://github.com/hazemahmedramadan/Sky-hearts-game.git
 cd Sky-hearts
 
 # 2. Install dependencies
